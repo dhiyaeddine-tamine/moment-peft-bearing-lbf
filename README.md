@@ -39,7 +39,8 @@ manifests/
     recordings.csv               the 82 recordings: file, class, date, windows per recording
     kfold5_seed42.csv            fold membership of every recording (5-fold, seed 42)
     uq_partitions_seeds0-4.csv   train / calibration / test recordings for each UQ seed
-figures/make_summary_figures.py  regenerates the paper's summary figures from the numbers above
+figures/make_summary_figures.py  regenerates the paper's result figures from the numbers above
+figures/make_audit_figures.py    regenerates the dataset-audit figures (Figs. 3-8, 14-15) from the raw data
 ```
 
 ## Reproducing
