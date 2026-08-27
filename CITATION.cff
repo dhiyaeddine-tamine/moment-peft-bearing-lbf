@@ -1,20 +1,27 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the paper below."
-title: "MOMENT-PEFT bearing fault diagnosis on the Fraunhofer LBF wind-turbine corpus"
+message: "If you use this code or these result files, please cite the journal article below (and the thesis where relevant)."
+type: software
+title: "Parameter-efficient fine-tuning of a time-series foundation model for bearing fault diagnosis on the Fraunhofer LBF wind-turbine corpus"
+version: 1.0.0
+date-released: 2026-08-27
+license: MIT
 authors:
   - family-names: Tamine
     given-names: Dhiya-Eddine
+    email: dhiyaeddine@univ-skikda.dz
+    affiliation: "Department of Petrochemical Engineering, University of 20 August 1955, Skikda, Algeria"
   - family-names: Zio
     given-names: Enrico
+    affiliation: "Centre de recherche sur les Risques et les Crises (CRC), Mines Paris-PSL, France; Energy Department, Politecnico di Milano, Italy"
   - family-names: Kerboua
     given-names: Adlen
-year: 2026
-license: MIT
+    affiliation: "Laboratory of Mechanical Engineering and Materials (LGMM), University of 20 August 1955, Skikda, Algeria"
 preferred-citation:
   type: article
   title: "Time-Series Foundation Model for Bearing Fault Diagnosis under Confounded, Data-Scarce Conditions"
   journal: "Mechanical Systems and Signal Processing"
   year: 2026
+  notes: "Submitted."
   authors:
     - family-names: Tamine
       given-names: Dhiya-Eddine
@@ -22,3 +29,25 @@ preferred-citation:
       given-names: Enrico
     - family-names: Kerboua
       given-names: Adlen
+references:
+  - type: thesis
+    title: "Extreme Parameter-Efficient Fine-Tuning of a Time-Series Foundation Model for Rolling-Element Bearing Fault Diagnosis under Confounded, Data-Scarce Conditions"
+    thesis-type: "Master's thesis"
+    institution:
+      name: "Université 20 Août 1955 - Skikda"
+    department: "Automation and Control in Petrochemical Industries"
+    year: 2026
+    authors:
+      - family-names: Tamine
+        given-names: Dhiya-Eddine
+  - type: data
+    title: "Wind turbine condition monitoring dataset of Fraunhofer LBF"
+    journal: "Scientific Data"
+    volume: 11
+    year: 2024
+    doi: 10.1038/s41597-024-03934-5
+    authors:
+      - family-names: Mostafavi
+        given-names: Atabak
+      - family-names: Friedmann
+        given-names: Andreas
