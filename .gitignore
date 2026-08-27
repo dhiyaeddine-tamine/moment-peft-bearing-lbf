@@ -1,0 +1,18 @@
+# dataset folders (download from Fraunhofer LBF / Zenodo)
+Healthy/
+Bearing/
+Low/
+Mid/
+High/
+5_Degrees/
+12_Degrees/
+15_Degrees/
+Weather.xlsx
+cache/
+# large raw dumps
+results/moment/*.npz
+results/moment/*.parquet
+__pycache__/
+*.pyc
+.venv*/
+.ipynb_checkpoints/

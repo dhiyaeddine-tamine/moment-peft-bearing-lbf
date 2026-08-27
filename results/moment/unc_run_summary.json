@@ -1,0 +1,39 @@
+{
+  "seeds": [
+    {
+      "seed": 1,
+      "test_acc": 0.8942468369539269,
+      "train_s": 220.80871391296387,
+      "n_test": 12567,
+      "n_cal": 11973,
+      "file": "D:\\Wind turbine condition monitoring dataset of Fraunhofer LBF\\results\\moment\\unc_seed1.npz"
+    },
+    {
+      "seed": 2,
+      "test_acc": 0.8511061594779564,
+      "train_s": 219.2979028224945,
+      "n_test": 12566,
+      "n_cal": 11969,
+      "file": "D:\\Wind turbine condition monitoring dataset of Fraunhofer LBF\\results\\moment\\unc_seed2.npz"
+    },
+    {
+      "seed": 3,
+      "test_acc": 0.7075344100564882,
+      "train_s": 218.04914236068726,
+      "n_test": 12569,
+      "n_cal": 11970,
+      "file": "D:\\Wind turbine condition monitoring dataset of Fraunhofer LBF\\results\\moment\\unc_seed3.npz"
+    },
+    {
+      "seed": 4,
+      "test_acc": 0.7817921375139265,
+      "train_s": 218.1187779903412,
+      "n_test": 12566,
+      "n_cal": 11971,
+      "file": "D:\\Wind turbine condition monitoring dataset of Fraunhofer LBF\\results\\moment\\unc_seed4.npz"
+    }
+  ],
+  "wall_s": 1943.32270860672,
+  "epochs": 10,
+  "T": 30
+}

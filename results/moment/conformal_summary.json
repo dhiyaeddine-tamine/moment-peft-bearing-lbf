@@ -1,0 +1,61 @@
+{
+  "target_coverage": 0.9,
+  "alpha": 0.1,
+  "n_seeds": 5,
+  "conformal": {
+    "LAC": {
+      "coverage_mean": 0.8787873038926053,
+      "coverage_sd": 0.0960301482162517,
+      "set_size_mean": 1.39714573515278,
+      "set_size_sd": 0.3352908661572121
+    },
+    "APS": {
+      "coverage_mean": 0.9972468915720192,
+      "coverage_sd": 0.003122771786512356,
+      "set_size_mean": 2.964525218789741,
+      "set_size_sd": 0.19849729485210213
+    },
+    "RAPS": {
+      "coverage_mean": 0.9822728074853211,
+      "coverage_sd": 0.01416487455621121,
+      "set_size_mean": 2.7443185854454457,
+      "set_size_sd": 0.3358222571448616,
+      "lambda": 0.01,
+      "k_reg": 1
+    }
+  },
+  "mondrian_LAC": {
+    "marginal_coverage_mean": 0.8653714052247832,
+    "set_size_mean": 1.431920690114747,
+    "per_class_coverage_mean": {
+      "Healthy": 0.8811661030365396,
+      "InnerRace": 0.8810922774339499,
+      "OutterRace": 0.8167391583519914,
+      "RollerElement": 0.8725208929011853,
+      "Mass": 0.8543588048702568
+    },
+    "per_class_coverage_sd": {
+      "Healthy": 0.121851312552424,
+      "InnerRace": 0.09128703950917662,
+      "OutterRace": 0.1857605521884368,
+      "RollerElement": 0.06709293974441409,
+      "Mass": 0.08962085224772762
+    }
+  },
+  "mc_dropout": {
+    "T": 30,
+    "mean_predictive_var_top": 0.005263156071305275,
+    "var_top_correct": 0.0043141086585819725,
+    "var_top_wrong": 0.009116543643176555,
+    "mean_predictive_entropy": 0.5421094775199891,
+    "mc_top1_accuracy": 0.8025420388559651,
+    "per_class_var_top": {
+      "Healthy": 0.0051264181733131405,
+      "InnerRace": 0.006436622980982065,
+      "OutterRace": 0.004187941737473011,
+      "RollerElement": 0.00715016657486558,
+      "Mass": 0.00443783150985837
+    },
+    "note": "raw top-1 accuracy (0.803) is far below the 0.90 conformal target, which is why MC-dropout is used inside the conformal layer, not instead of it."
+  }
+}

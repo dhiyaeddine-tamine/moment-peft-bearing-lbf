@@ -1,0 +1,1506 @@
+{
+  "summary": {
+    "model": "qwen2.5:3b-instruct",
+    "n_vectors": 60,
+    "n_schema_valid": 60,
+    "schema_validity_rate": 1.0,
+    "value_binding_pass_rate": 0.9167,
+    "hallucinated_number_rate": 0.0833,
+    "total_ungrounded_numbers": 8,
+    "diagnosis_fidelity_rate": 1.0,
+    "n_multiclass_sets": 30,
+    "ambiguity_ack_rate": 0.7667,
+    "wall_s": 520.2
+  },
+  "per_report": [
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 3,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 3,
+      "schema_ok": true
+    },
+    {
+      "value_bound": false,
+      "n_ungrounded": 1,
+      "ungrounded": [
+        [
+          48.0,
+          "The detected condition requires a review of the maintenance schedule to ensure t"
+        ]
+      ],
+      "fidelity": true,
+      "multi": true,
+      "ack": false,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 3,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 3,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": false,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": false,
+      "n_ungrounded": 4,
+      "ungrounded": [
+        [
+          24.0,
+          "Perform a vibration analysis of the front bearing using a portable accelerometer"
+        ],
+        [
+          48.0,
+          "Monitor the bearing temperature and compare it with the rear bearing. If there a"
+        ],
+        [
+          168.0,
+          "Schedule a comprehensive inspection and replacement if necessary within 168 hour"
+        ],
+        [
+          168.0,
+          "Given the high probability of a roller element fault (74.54% confidence), it's p"
+        ]
+      ],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 3,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 3,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": false,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": false,
+      "n_ungrounded": 1,
+      "ungrounded": [
+        [
+          24.0,
+          "Schedule a follow-up inspection within the next 24 hours to monitor any changes "
+        ]
+      ],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 3,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 3,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": false,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": false,
+      "n_ungrounded": 1,
+      "ungrounded": [
+        [
+          48.0,
+          "Wear in the housing can contribute to mass imbalances. This action should be per"
+        ]
+      ],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": false,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 3,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": true,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": false,
+      "n_ungrounded": 1,
+      "ungrounded": [
+        [
+          48.0,
+          "Regular maintenance is essential for preventing bearing failures. This action sh"
+        ]
+      ],
+      "fidelity": true,
+      "multi": true,
+      "ack": false,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": true,
+      "ack": false,
+      "set_size": 2,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    },
+    {
+      "value_bound": true,
+      "n_ungrounded": 0,
+      "ungrounded": [],
+      "fidelity": true,
+      "multi": false,
+      "ack": null,
+      "set_size": 1,
+      "schema_ok": true
+    }
+  ],
+  "examples": [
+    {
+      "context": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "timestamp": "2026-01-01T00:00:00",
+        "recording_path": "recording_2",
+        "operating": {
+          "rpm": 50.0,
+          "wind_speed_ms": null,
+          "ambient_temp_c": null,
+          "bearing_temp_front_c": null,
+          "bearing_temp_rear_c": null,
+          "power_w": null
+        },
+        "prediction": {
+          "top_class": "bearing_inner_race",
+          "class_probabilities": {
+            "healthy": 0.007,
+            "bearing_inner_race": 0.6905,
+            "bearing_outer_race": 0.0938,
+            "bearing_roller_element": 0.193,
+            "mass_imbalance": 0.0158
+          },
+          "conformal_set": [
+            "bearing_inner_race",
+            "bearing_roller_element"
+          ],
+          "coverage_level": 0.9,
+          "epistemic_variance": 0.007969
+        },
+        "spectral_evidence": [],
+        "twin_divergence": null,
+        "top_features": [
+          {
+            "name": "brng_f_x.kurtosis",
+            "value": 1.893,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.crest",
+            "value": 4.343,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.rms",
+            "value": 0.00406,
+            "contribution": 0.0
+          }
+        ],
+        "notes": "Shaft frequency f_r = 0.83 Hz (50 rpm). Characteristic fault-frequency lines for the candidate classes: BPFI 6.407 f_r = 5.34 Hz; 2xBSF 5.858 f_r = 4.88 Hz."
+      },
+      "report": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "report_timestamp": "2026-01-01T00:00:00Z",
+        "detected_condition": "bearing_inner_race",
+        "confidence_summary": "The predicted class is 'bearing_inner_race' with a softmax probability of 0.6905 and a conformal prediction set containing 'bearing_inner_race' and 'bearing_roller_element'. The epistemic variance is 0.007969, indicating the level of uncertainty in the classification.",
+        "physical_evidence": {
+          "spectral_citations": [
+            {
+              "frequency_hz": 5.34,
+              "amplitude": 1.893,
+              "matched_label": "BPFI"
+            },
+            {
+              "frequency_hz": 4.88,
+              "amplitude": 4.343,
+              "matched_label": "2xBSF"
+            }
+          ],
+          "feature_citations": [
+            {
+              "feature_name": "brng_f_x.kurtosis",
+              "value": 1.893,
+              "contribution": 0.0
+            },
+            {
+              "feature_name": "brng_f_x.crest",
+              "value": 4.343,
+              "contribution": 0.0
+            },
+            {
+              "feature_name": "brng_f_x.rms",
+              "value": 0.00406,
+              "contribution": 0.0
+            }
+          ]
+        },
+        "twin_assessment": {
+          "twin_used": false,
+          "interpretation": "Twin data not available for analysis."
+        },
+        "recommended_actions": [
+          {
+            "action": "Inspect the inner race of the front bearing",
+            "reason": "The detected condition is 'bearing_inner_race' with a high probability (0.6905). The spectral evidence matches fault-frequency lines indicative of an inner race issue.",
+            "urgency": "watch",
+            "cited_sources": [
+              "BPFI characteristic frequency line at 5.34 Hz"
+            ]
+          },
+          {
+            "action": "Monitor the bearing temperature and power consumption",
+            "reason": "The detected condition is 'bearing_inner_race'. Monitoring these parameters can help in tracking any changes that may indicate a worsening condition.",
+            "urgency": "watch",
+            "cited_sources": []
+          },
+          {
+            "action": "Perform vibration analysis if not already done",
+            "reason": "The detected condition is 'bearing_inner_race'. Vibration analysis can provide additional insights into the bearing's health and help in diagnosing any potential issues.",
+            "urgency": "watch",
+            "cited_sources": []
+          },
+          {
+            "action": "Review maintenance schedule for this asset",
+            "reason": "The detected condition is 'bearing_inner_race'. Reviewing the current maintenance schedule to ensure that it aligns with the current health of the bearing.",
+            "urgency": "watch",
+            "cited_sources": []
+          },
+          {
+            "action": "Schedule a replacement if necessary",
+            "reason": "The detected condition is 'bearing_inner_race'. If the issue persists or worsens, consider scheduling a replacement to prevent potential failure.",
+            "urgency": "watch",
+            "cited_sources": []
+          }
+        ],
+        "overall_urgency": "watch",
+        "follow_up_window_hours": 24
+      }
+    },
+    {
+      "context": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "timestamp": "2026-01-01T00:00:00",
+        "recording_path": "recording_12",
+        "operating": {
+          "rpm": 50.0,
+          "wind_speed_ms": null,
+          "ambient_temp_c": null,
+          "bearing_temp_front_c": null,
+          "bearing_temp_rear_c": null,
+          "power_w": null
+        },
+        "prediction": {
+          "top_class": "bearing_outer_race",
+          "class_probabilities": {
+            "healthy": 0.0021,
+            "bearing_inner_race": 0.2901,
+            "bearing_outer_race": 0.4981,
+            "bearing_roller_element": 0.2081,
+            "mass_imbalance": 0.0016
+          },
+          "conformal_set": [
+            "bearing_inner_race",
+            "bearing_outer_race",
+            "bearing_roller_element"
+          ],
+          "coverage_level": 0.9,
+          "epistemic_variance": 0.006501
+        },
+        "spectral_evidence": [],
+        "twin_divergence": null,
+        "top_features": [
+          {
+            "name": "brng_f_x.kurtosis",
+            "value": 3.18,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.crest",
+            "value": 7.088,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.rms",
+            "value": 0.00504,
+            "contribution": 0.0
+          }
+        ],
+        "notes": "Shaft frequency f_r = 0.83 Hz (50 rpm). Characteristic fault-frequency lines for the candidate classes: BPFI 6.407 f_r = 5.34 Hz; BPFO 4.593 f_r = 3.83 Hz; 2xBSF 5.858 f_r = 4.88 Hz."
+      },
+      "report": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "report_timestamp": "2026-01-01T00:00:00Z",
+        "detected_condition": "bearing_outer_race",
+        "confidence_summary": "The predicted class is 'bearing_outer_race' with a softmax probability of 49.81%. The conformal prediction set includes 'bearing_inner_race', 'bearing_outer_race', and 'bearing_roller_element'. The epistemic variance is 0.006501, indicating the level of uncertainty in the classification.",
+        "physical_evidence": {
+          "spectral_citations": [
+            {
+              "frequency_hz": 3.83,
+              "amplitude": 7.088,
+              "matched_label": "BPFO"
+            },
+            {
+              "frequency_hz": 4.88,
+              "amplitude": 0.00504,
+              "matched_label": "2xBSF"
+            }
+          ],
+          "feature_citations": [
+            {
+              "feature_name": "brng_f_x.crest",
+              "value": 7.088,
+              "contribution": 0.0
+            },
+            {
+              "feature_name": "brng_f_x.rms",
+              "value": 0.00504,
+              "contribution": 0.0
+            }
+          ]
+        },
+        "twin_assessment": {
+          "twin_used": false,
+          "interpretation": "No twin data available for comparison."
+        },
+        "recommended_actions": [
+          {
+            "action": "Perform a vibration analysis on the front bearing to confirm the detected condition.",
+            "reason": "The spectral evidence matches with fault-frequency lines indicative of 'bearing_outer_race'. The amplitude and frequency are consistent with BPFO characteristic fault frequencies (4.593 Hz).",
+            "urgency": "watch",
+            "cited_sources": [
+              "BPFO 4.593 f_r = 3.83 Hz"
+            ]
+          },
+          {
+            "action": "Schedule a bearing replacement or repair as soon as the next maintenance window allows.",
+            "reason": "The detected condition is 'bearing_outer_race', which indicates wear on the outer race of the front bearing. This could lead to catastrophic failure if not addressed promptly.",
+            "urgency": "watch",
+            "cited_sources": [
+              "BPFO 4.593 f_r = 3.83 Hz"
+            ]
+          },
+          {
+            "action": "Monitor the bearing temperature and shaft vibration levels closely during operation to detect any further degradation.",
+            "reason": "The detected condition is 'bearing_outer_race', which suggests that the inner race may also be affected. Monitoring these parameters will help in early detection of potential issues.",
+            "urgency": "watch",
+            "cited_sources": []
+          }
+        ],
+        "overall_urgency": "watch",
+        "follow_up_window_hours": 24
+      }
+    },
+    {
+      "context": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "timestamp": "2026-01-01T00:00:00",
+        "recording_path": "recording_21",
+        "operating": {
+          "rpm": 50.0,
+          "wind_speed_ms": null,
+          "ambient_temp_c": null,
+          "bearing_temp_front_c": null,
+          "bearing_temp_rear_c": null,
+          "power_w": null
+        },
+        "prediction": {
+          "top_class": "bearing_roller_element",
+          "class_probabilities": {
+            "healthy": 0.0012,
+            "bearing_inner_race": 0.0912,
+            "bearing_outer_race": 0.0525,
+            "bearing_roller_element": 0.8534,
+            "mass_imbalance": 0.0016
+          },
+          "conformal_set": [
+            "bearing_inner_race",
+            "bearing_outer_race",
+            "bearing_roller_element"
+          ],
+          "coverage_level": 0.9,
+          "epistemic_variance": 0.004631
+        },
+        "spectral_evidence": [],
+        "twin_divergence": null,
+        "top_features": [
+          {
+            "name": "brng_f_x.kurtosis",
+            "value": 31.235,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.crest",
+            "value": 8.648,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.rms",
+            "value": 0.01687,
+            "contribution": 0.0
+          }
+        ],
+        "notes": "Shaft frequency f_r = 0.83 Hz (50 rpm). Characteristic fault-frequency lines for the candidate classes: BPFI 6.407 f_r = 5.34 Hz; BPFO 4.593 f_r = 3.83 Hz; 2xBSF 5.858 f_r = 4.88 Hz."
+      },
+      "report": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "report_timestamp": "2026-01-01T00:00:00Z",
+        "detected_condition": "bearing_roller_element",
+        "confidence_summary": "The predicted class is 'bearing_roller_element' with a softmax probability of 85.34%. The conformal prediction set includes 'bearing_inner_race', 'bearing_outer_race', and 'bearing_roller_element'. The epistemic variance is 0.004631, indicating the uncertainty in the classification.",
+        "physical_evidence": {
+          "spectral_citations": [
+            {
+              "frequency_hz": 5.34,
+              "amplitude": 8.648,
+              "matched_label": "BPFO"
+            },
+            {
+              "frequency_hz": 3.83,
+              "amplitude": 0.01687,
+              "matched_label": "2xBSF"
+            }
+          ],
+          "feature_citations": [
+            {
+              "feature_name": "brng_f_x.kurtosis",
+              "value": 31.235,
+              "contribution": 0.0
+            },
+            {
+              "feature_name": "brng_f_x.crest",
+              "value": 8.648,
+              "contribution": 0.0
+            },
+            {
+              "feature_name": "brng_f_x.rms",
+              "value": 0.01687,
+              "contribution": 0.0
+            }
+          ]
+        },
+        "twin_assessment": {
+          "twin_used": false,
+          "interpretation": "No twin data available for comparison."
+        },
+        "recommended_actions": [
+          {
+            "action": "Perform a vibration analysis using the fault-frequency lines provided in the notes to confirm the presence of roller elements faults.",
+            "reason": "The spectral evidence and top features indicate potential roller element faults, which are critical. Further confirmation is needed before proceeding with any action.",
+            "urgency": "watch",
+            "cited_sources": [
+              "BPFI 6.407 f_r = 5.34 Hz; BPFO 4.593 f_r = 3.83 Hz; 2xBSF 5.858 f_r = 4.88 Hz."
+            ]
+          },
+          {
+            "action": "If roller elements faults are confirmed, schedule a bearing replacement or repair as soon as possible.",
+            "reason": "The detected condition is 'bearing_roller_element', which requires immediate attention to prevent potential failure of the front bearing.",
+            "urgency": "watch",
+            "cited_sources": [
+              "BPFI 6.407 f_r = 5.34 Hz; BPFO 4.593 f_r = 3.83 Hz; 2xBSF 5.858 f_r = 4.88 Hz."
+            ]
+          },
+          {
+            "action": "Monitor the bearing temperature and ensure it remains within acceptable limits.",
+            "reason": "The detected condition is 'bearing_roller_element', which can lead to increased bearing temperatures over time. Monitoring will help in identifying any changes that may indicate a worsening condition.",
+            "urgency": "watch",
+            "cited_sources": []
+          },
+          {
+            "action": "Review the lubrication system and ensure it is functioning correctly.",
+            "reason": "Proper lubrication is crucial for bearing performance. Any issues with the lubrication system can exacerbate roller element faults.",
+            "urgency": "watch",
+            "cited_sources": []
+          }
+        ],
+        "overall_urgency": "watch",
+        "follow_up_window_hours": 24
+      }
+    },
+    {
+      "context": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "timestamp": "2026-01-01T00:00:00",
+        "recording_path": "recording_71",
+        "operating": {
+          "rpm": 50.0,
+          "wind_speed_ms": null,
+          "ambient_temp_c": null,
+          "bearing_temp_front_c": null,
+          "bearing_temp_rear_c": null,
+          "power_w": null
+        },
+        "prediction": {
+          "top_class": "mass_imbalance",
+          "class_probabilities": {
+            "healthy": 0.1647,
+            "bearing_inner_race": 0.0,
+            "bearing_outer_race": 0.0,
+            "bearing_roller_element": 0.0002,
+            "mass_imbalance": 0.8351
+          },
+          "conformal_set": [
+            "healthy",
+            "mass_imbalance"
+          ],
+          "coverage_level": 0.9,
+          "epistemic_variance": 0.002572
+        },
+        "spectral_evidence": [],
+        "twin_divergence": null,
+        "top_features": [
+          {
+            "name": "brng_f_x.kurtosis",
+            "value": 32.312,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.crest",
+            "value": 16.648,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.rms",
+            "value": 0.51719,
+            "contribution": 0.0
+          }
+        ],
+        "notes": "Shaft frequency f_r = 0.83 Hz (50 rpm). Characteristic fault-frequency lines for the candidate classes: none (non-bearing)."
+      },
+      "report": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "report_timestamp": "2026-01-01T00:00:00Z",
+        "detected_condition": "mass_imbalance",
+        "confidence_summary": "The predicted class is 'mass_imbalance' with a softmax probability of 83.51%. The conformal prediction set includes only the 'mass_imbalance' class, indicating high confidence in this diagnosis. The epistemic variance is 0.002572, suggesting that the uncertainty around this classification is relatively low.",
+        "physical_evidence": {
+          "spectral_citations": [
+            {
+              "frequency_hz": 83,
+              "amplitude": 16.648,
+              "matched_label": "none (non-bearing)"
+            }
+          ],
+          "feature_citations": []
+        },
+        "twin_assessment": {
+          "twin_used": false,
+          "interpretation": "Twin data not available for this observation window."
+        },
+        "recommended_actions": [
+          {
+            "action": "Perform a vibration analysis on the front bearing to confirm the diagnosis.",
+            "reason": "The detected condition is 'mass_imbalance', which requires further verification through vibration analysis. This action should be performed within 24 hours of receiving this report.",
+            "urgency": "urgent"
+          },
+          {
+            "action": "Monitor the bearing temperature and ensure it remains within normal operating range.",
+            "reason": "Maintain monitoring of the bearing temperature as a precautionary measure to prevent overheating. This action should be performed within 24 hours of receiving this report.",
+            "urgency": "urgent"
+          },
+          {
+            "action": "Review and update the maintenance schedule for the front bearing based on the current condition assessment.",
+            "reason": "The detected condition requires a review of the maintenance schedule to ensure that the bearing is properly maintained. This action should be performed within 48 hours of receiving this report.",
+            "urgency": "urgent"
+          }
+        ],
+        "overall_urgency": "urgent",
+        "follow_up_window_hours": 24
+      }
+    },
+    {
+      "context": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "timestamp": "2026-01-01T00:00:00",
+        "recording_path": "recording_12",
+        "operating": {
+          "rpm": 50.0,
+          "wind_speed_ms": null,
+          "ambient_temp_c": null,
+          "bearing_temp_front_c": null,
+          "bearing_temp_rear_c": null,
+          "power_w": null
+        },
+        "prediction": {
+          "top_class": "bearing_outer_race",
+          "class_probabilities": {
+            "healthy": 0.0167,
+            "bearing_inner_race": 0.0056,
+            "bearing_outer_race": 0.5486,
+            "bearing_roller_element": 0.2036,
+            "mass_imbalance": 0.2255
+          },
+          "conformal_set": [
+            "bearing_outer_race"
+          ],
+          "coverage_level": 0.9,
+          "epistemic_variance": 0.022887
+        },
+        "spectral_evidence": [],
+        "twin_divergence": null,
+        "top_features": [
+          {
+            "name": "brng_f_x.kurtosis",
+            "value": 3.18,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.crest",
+            "value": 7.088,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.rms",
+            "value": 0.00504,
+            "contribution": 0.0
+          }
+        ],
+        "notes": "Shaft frequency f_r = 0.83 Hz (50 rpm). Characteristic fault-frequency lines for the candidate classes: BPFO 4.593 f_r = 3.83 Hz."
+      },
+      "report": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "report_timestamp": "2026-01-01T00:00:00Z",
+        "detected_condition": "bearing_outer_race",
+        "confidence_summary": "The predicted class is 'bearing_outer_race' with a softmax probability of 54.86%. The conformal prediction set contains only this class, indicating high confidence in the diagnosis. The epistemic variance is 0.022887, suggesting that there is still some uncertainty but it is within an acceptable range.",
+        "physical_evidence": {
+          "spectral_citations": [
+            {
+              "frequency_hz": 3.83,
+              "amplitude": 1.0,
+              "matched_label": "BPFO"
+            }
+          ],
+          "feature_citations": []
+        },
+        "twin_assessment": {
+          "twin_used": false,
+          "interpretation": "No twin data available for comparison."
+        },
+        "recommended_actions": [
+          {
+            "action": "Perform a visual inspection of the front bearing outer race.",
+            "reason": "The detected condition is 'bearing_outer_race', which corresponds to fault-frequency lines at 3.83 Hz, indicative of an issue with the outer race. Visual inspection can help identify any visible damage or wear.",
+            "urgency": "urgent",
+            "cited_sources": [
+              "top_features.crest.value = 7.088"
+            ]
+          },
+          {
+            "action": "Measure and record the temperature of the front bearing.",
+            "reason": "The detected condition is 'bearing_outer_race', which suggests a potential issue with the outer race. Monitoring the bearing's temperature can help in assessing its health over time.",
+            "urgency": "urgent",
+            "cited_sources": [
+              "recording_path = recording_12"
+            ]
+          },
+          {
+            "action": "Schedule a maintenance window for further inspection and potential repair of the front bearing outer race.",
+            "reason": "Given the detected condition, it is recommended to schedule a maintenance window to inspect and potentially replace the outer race. This action should be taken within 48 hours to address any immediate issues.",
+            "urgency": "urgent",
+            "cited_sources": [
+              "recording_path = recording_12"
+            ]
+          }
+        ],
+        "overall_urgency": "urgent",
+        "follow_up_window_hours": 48
+      }
+    },
+    {
+      "context": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "timestamp": "2026-01-01T00:00:00",
+        "recording_path": "recording_62",
+        "operating": {
+          "rpm": 50.0,
+          "wind_speed_ms": null,
+          "ambient_temp_c": null,
+          "bearing_temp_front_c": null,
+          "bearing_temp_rear_c": null,
+          "power_w": null
+        },
+        "prediction": {
+          "top_class": "mass_imbalance",
+          "class_probabilities": {
+            "healthy": 0.0062,
+            "bearing_inner_race": 0.0001,
+            "bearing_outer_race": 0.0002,
+            "bearing_roller_element": 0.0014,
+            "mass_imbalance": 0.9922
+          },
+          "conformal_set": [
+            "mass_imbalance"
+          ],
+          "coverage_level": 0.9,
+          "epistemic_variance": 8.3e-05
+        },
+        "spectral_evidence": [],
+        "twin_divergence": null,
+        "top_features": [
+          {
+            "name": "brng_f_x.kurtosis",
+            "value": 50.928,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.crest",
+            "value": 20.783,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.rms",
+            "value": 0.28491,
+            "contribution": 0.0
+          }
+        ],
+        "notes": "Shaft frequency f_r = 0.83 Hz (50 rpm). Characteristic fault-frequency lines for the candidate classes: none (non-bearing)."
+      },
+      "report": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "report_timestamp": "2026-01-01T00:00:00Z",
+        "detected_condition": "mass_imbalance",
+        "confidence_summary": "The predicted class is 'mass_imbalance' with a softmax probability of 99.22%. The conformal prediction set contains only this class, indicating high confidence in the diagnosis. The epistemic variance is 0.000083, suggesting that the uncertainty around this diagnosis is minimal.",
+        "physical_evidence": {
+          "spectral_citations": [],
+          "feature_citations": [
+            {
+              "feature_name": "brng_f_x.kurtosis",
+              "value": 50.928,
+              "contribution": 0.0
+            },
+            {
+              "feature_name": "brng_f_x.crest",
+              "value": 20.783,
+              "contribution": 0.0
+            },
+            {
+              "feature_name": "brng_f_x.rms",
+              "value": 0.28491,
+              "contribution": 0.0
+            }
+          ]
+        },
+        "twin_assessment": {
+          "twin_used": false,
+          "interpretation": "Twin data is not available for this observation window."
+        },
+        "recommended_actions": [
+          {
+            "action": "Perform a vibration analysis using the fault-frequency lines provided in the notes. The shaft frequency (50 rpm) corresponds to a characteristic fault-frequency line.",
+            "reason": "The detected condition 'mass_imbalance' is supported by the spectral evidence and feature contributions, which are all zero, indicating no significant contribution from these features.",
+            "urgency": "info",
+            "cited_sources": [
+              "notes: Characteristic fault-frequency lines for the candidate classes: none (non-bearing)."
+            ]
+          },
+          {
+            "action": "Inspect the bearing housing and seals for any signs of contamination or wear that could contribute to a mass imbalance.",
+            "reason": "While the spectral evidence is inconclusive, visual inspection can provide additional insights into potential causes of the detected condition.",
+            "urgency": "watch",
+            "cited_sources": []
+          },
+          {
+            "action": "Schedule a bearing replacement if no other issues are found. The current operating conditions and lack of significant spectral evidence suggest that a mass imbalance is likely causing the observed fault.",
+            "reason": "Given the high confidence in the detected condition, it is recommended to replace the bearing as a precautionary measure to prevent potential failure.",
+            "urgency": "watch",
+            "cited_sources": []
+          }
+        ],
+        "overall_urgency": "watch",
+        "follow_up_window_hours": 24
+      }
+    },
+    {
+      "context": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "timestamp": "2026-01-01T00:00:00",
+        "recording_path": "recording_60",
+        "operating": {
+          "rpm": 50.0,
+          "wind_speed_ms": null,
+          "ambient_temp_c": null,
+          "bearing_temp_front_c": null,
+          "bearing_temp_rear_c": null,
+          "power_w": null
+        },
+        "prediction": {
+          "top_class": "healthy",
+          "class_probabilities": {
+            "healthy": 0.5875,
+            "bearing_inner_race": 0.0,
+            "bearing_outer_race": 0.0002,
+            "bearing_roller_element": 0.0019,
+            "mass_imbalance": 0.4104
+          },
+          "conformal_set": [
+            "healthy",
+            "mass_imbalance"
+          ],
+          "coverage_level": 0.9,
+          "epistemic_variance": 0.015858
+        },
+        "spectral_evidence": [],
+        "twin_divergence": null,
+        "top_features": [
+          {
+            "name": "brng_f_x.kurtosis",
+            "value": 37.052,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.crest",
+            "value": 18.273,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.rms",
+            "value": 0.34083,
+            "contribution": 0.0
+          }
+        ],
+        "notes": "Shaft frequency f_r = 0.83 Hz (50 rpm). Characteristic fault-frequency lines for the candidate classes: none (non-bearing)."
+      },
+      "report": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "report_timestamp": "2026-01-01T00:00:00Z",
+        "detected_condition": "healthy",
+        "confidence_summary": "The predicted class is 'healthy' with a softmax probability of 58.75%. The conformal prediction set includes only the 'healthy' class, indicating that the mass imbalance has a very low probability (41.04%) and is not supported by spectral evidence. The epistemic variance is 0.015858.",
+        "physical_evidence": {
+          "spectral_citations": [],
+          "feature_citations": [
+            {
+              "feature_name": "brng_f_x.kurtosis",
+              "value": 37.052,
+              "contribution": 0.0
+            },
+            {
+              "feature_name": "brng_f_x.crest",
+              "value": 18.273,
+              "contribution": 0.0
+            },
+            {
+              "feature_name": "brng_f_x.rms",
+              "value": 0.34083,
+              "contribution": 0.0
+            }
+          ]
+        },
+        "twin_assessment": {
+          "twin_used": false,
+          "interpretation": "No twin data available for comparison."
+        },
+        "recommended_actions": [
+          {
+            "action": "Continue monitoring",
+            "reason": "The current condition is 'healthy' with a high confidence level. No immediate action is required.",
+            "urgency": "urgent",
+            "cited_sources": []
+          }
+        ],
+        "overall_urgency": "urgent",
+        "follow_up_window_hours": 24
+      }
+    },
+    {
+      "context": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "timestamp": "2026-01-01T00:00:00",
+        "recording_path": "recording_46",
+        "operating": {
+          "rpm": 50.0,
+          "wind_speed_ms": null,
+          "ambient_temp_c": null,
+          "bearing_temp_front_c": null,
+          "bearing_temp_rear_c": null,
+          "power_w": null
+        },
+        "prediction": {
+          "top_class": "bearing_roller_element",
+          "class_probabilities": {
+            "healthy": 0.0464,
+            "bearing_inner_race": 0.023,
+            "bearing_outer_race": 0.0011,
+            "bearing_roller_element": 0.7644,
+            "mass_imbalance": 0.1651
+          },
+          "conformal_set": [
+            "bearing_roller_element"
+          ],
+          "coverage_level": 0.9,
+          "epistemic_variance": 0.005123
+        },
+        "spectral_evidence": [],
+        "twin_divergence": null,
+        "top_features": [
+          {
+            "name": "brng_f_x.kurtosis",
+            "value": 1539.624,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.crest",
+            "value": 80.725,
+            "contribution": 0.0
+          },
+          {
+            "name": "brng_f_x.rms",
+            "value": 0.04283,
+            "contribution": 0.0
+          }
+        ],
+        "notes": "Shaft frequency f_r = 0.83 Hz (50 rpm). Characteristic fault-frequency lines for the candidate classes: 2xBSF 5.858 f_r = 4.88 Hz."
+      },
+      "report": {
+        "asset_id": "LBF-750W-frontbearing UBC 6007-2Z",
+        "report_timestamp": "2026-01-01T00:00:00Z",
+        "detected_condition": "bearing_roller_element",
+        "confidence_summary": "The predicted class is 'bearing_roller_element' with a softmax probability of 76.44%. The conformal prediction set indicates that the most likely condition is 'bearing_roller_element'. The epistemic variance is 0.005123, which represents the uncertainty in the classification result.",
+        "physical_evidence": {
+          "spectral_citations": [
+            {
+              "frequency_hz": 4.88,
+              "amplitude": 0.04283,
+              "matched_label": "2xBSF"
+            }
+          ],
+          "feature_citations": []
+        },
+        "twin_assessment": {
+          "twin_used": false,
+          "interpretation": "Twin data is not available for this observation window."
+        },
+        "recommended_actions": [
+          {
+            "action": "Perform a vibration analysis on the front bearing to confirm the presence of roller elements faults.",
+            "reason": "The spectral evidence does not provide direct confirmation, but the fault-frequency line at 4.88 Hz is consistent with the characteristic frequency for roller elements (2xBSF).",
+            "urgency": "urgent",
+            "cited_sources": [
+              "brng_f_x.crest: 80.725"
+            ]
+          },
+          {
+            "action": "Check the bearing temperature and ensure it is within normal operating range.",
+            "reason": "The bearing temperature should be monitored as a precautionary measure, especially if the fault condition persists or worsens.",
+            "urgency": "urgent",
+            "cited_sources": []
+          },
+          {
+            "action": "Schedule a scheduled maintenance check for the front bearing to replace any damaged roller elements and inspect the inner and outer races for wear or damage.",
+            "reason": "The presence of roller element faults necessitates a more comprehensive inspection and potential replacement of components. This action is recommended as it addresses both immediate and future concerns.",
+            "urgency": "urgent",
+            "cited_sources": []
+          },
+          {
+            "action": "Review the lubrication system to ensure proper lubrication, which can help prevent further damage to the bearing elements.",
+            "reason": "Proper lubrication is crucial for maintaining the health of rolling element bearings. Any issues with the lubrication system should be addressed promptly to avoid future failures.",
+            "urgency": "urgent",
+            "cited_sources": []
+          }
+        ],
+        "overall_urgency": "urgent",
+        "follow_up_window_hours": 24
+      }
+    }
+  ]
+}

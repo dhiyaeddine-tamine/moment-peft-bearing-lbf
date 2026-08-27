@@ -1,0 +1,11 @@
+# Versions used for the reported runs (Windows 10, RTX 4060, CUDA 12.4)
+torch==2.5.1
+momentfm==0.1.4
+transformers==4.33.3
+scikit-learn==1.7.2
+scipy==1.15.3
+numpy==2.2.6
+pandas
+pyarrow
+matplotlib
+openpyxl

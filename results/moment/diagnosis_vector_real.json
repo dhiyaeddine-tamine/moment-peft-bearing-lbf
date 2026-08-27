@@ -1,0 +1,37 @@
+{
+  "asset_id": "LBF-750W-frontbearing",
+  "bearing": "UBC 6007-2Z (11 balls)",
+  "true_class": "RollerElement",
+  "predicted_class": "RollerElement",
+  "softmax": {
+    "Healthy": 0.0043,
+    "InnerRace": 0.2897,
+    "OutterRace": 0.0217,
+    "RollerElement": 0.6802,
+    "Mass": 0.0041
+  },
+  "top1_confidence": 0.6802,
+  "conformal_set_LAC_0.90": [
+    "InnerRace",
+    "RollerElement"
+  ],
+  "coverage_level": 0.9,
+  "mc_epistemic_var_topclass": 0.009505,
+  "fault_frequency_multipliers_of_fr": {
+    "FTF": 0.417,
+    "BPFO": 4.593,
+    "BSF": 2.929,
+    "2xBSF": 5.858,
+    "BPFI": 6.407
+  },
+  "f_r_hz_approx": 0.83,
+  "fault_frequencies_hz_approx": {
+    "FTF": 0.346,
+    "BPFO": 3.812,
+    "BSF": 2.431,
+    "2xBSF": 4.862,
+    "BPFI": 5.318
+  },
+  "note": "Real window drawn from the seed-0 held-out test recordings; conformal set computed by split LAC at target coverage 0.90. The set widens along the physically predicted 2xBSF (5.86 f_r) vs BPFI (6.41 f_r) confusion axis.",
+  "source_recording_id": 16
+}
