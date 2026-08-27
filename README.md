@@ -66,6 +66,12 @@ batch order are not seeded, so re-runs reproduce the numbers up to run-to-run va
 
 ## Notes
 
+* `notebooks/moment_finetune/diagnosis_vector.py` and `llm/` annotate the diagnosis vector
+  with illustrative characteristic-frequency lines computed for f_r = 0.83 Hz (50 rpm). The
+  dataset descriptor gives a nominal shaft speed of 600 rpm, which the paper uses; these
+  annotations are text context for the report generator only and play no role in
+  classification, calibration, or the reported metrics.
+
 * The distributed dataset spells the outer-race folder `OutterRace`; the code keeps that
   spelling, the paper writes OuterRace.
 * All five classes are recorded on class-specific days (`manifests/recordings.csv`), so a
