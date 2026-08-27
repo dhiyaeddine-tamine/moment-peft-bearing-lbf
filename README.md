@@ -6,7 +6,7 @@ Code, split manifests and result files for
 > Diagnosis under Confounded, Data-Scarce Conditions*, submitted to
 > Mechanical Systems and Signal Processing (2026).
 
-Everything reported in the paper (Tables 3–9, Figs. 9–13) is computed from the
+Everything reported in the paper (Tables 3–10, Figs. 9–13) is computed from the
 files in `results/moment/`; nothing is transcribed by hand.
 
 ## Layout
@@ -29,11 +29,11 @@ notebooks/moment_finetune/
 llm/                            schema-constrained Qwen2.5-3B-Instruct work-order generator
                                 (Ollama), value-binding validator, faithfulness evaluation
 results/moment/
-    metrics_kfold_20260519_145810.jsonl      20 rows = 4 modes x 5 folds (Tables 3–4, Fig. 9–10)
-    metrics_loro4_rmsnorm_*.jsonl, summary_loro4_*.json   46 LORO folds (Table 5, Fig. 11)
-    conformal_summary.json                   Tables 6–7, Figs. 12–13
+    metrics_kfold_20260519_145810.jsonl      20 rows = 4 modes x 5 folds (Tables 3–5, Figs. 9–10)
+    metrics_loro4_rmsnorm_*.jsonl, summary_loro4_*.json   46 LORO folds (Table 6, Fig. 11)
+    conformal_summary.json                   Tables 7–8, Figs. 12–13
     unc_run_summary.json                     per-partition test accuracy and timing
-    llm_faithfulness_summary.json            Table 8 (60 real diagnosis vectors)
+    llm_faithfulness_summary.json            Table 9 (60 real diagnosis vectors)
     diagnosis_vector_real.json               the worked example of Section 7.6
 manifests/
     recordings.csv               the 82 recordings: file, class, date, windows per recording
